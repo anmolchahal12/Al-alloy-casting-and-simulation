@@ -1,0 +1,3 @@
+trace_id,associated_condition_id,alloy,record_count,max_engineering_stress_mpa,strain_at_peak_pct,time_at_peak_s,last_recorded_strain_pct,screened_condition_mean_uts_mpa
+example-01,1,AlSi9Cu3Fe,9193,300.520558,0.916717,183.860000,0.917463,330.166667
+example-03,3,AlMg4Fe2,25337,274.406464,6.438953,456.220000,7.695532,256.900000
