@@ -33,11 +33,20 @@ COMPARISONS = [
     ("3", "7", "Heat treatment: as cast to T6"),
 ]
 TENSILE_KEYS = [key for key, _, _ in TENSILE_METRICS]
+INSTRUMENT_COLUMNS = {
+    "load_N": "force_n",
+    "stroke_mm": "stroke_mm",
+    "stress_MPa": "stress_mpa",
+    "strain_%": "strain_pct",
+    "time_s": "time_s",
+    "elongation (high resolution)_mm": "extensometer_extension_mm",
+    "position_mm": "position_mm",
+}
 
 
-def read_csv(path, required):
+def read_csv(path, required, delimiter=","):
     with path.open(newline="", encoding="utf-8-sig") as handle:
-        reader = csv.DictReader(handle)
+        reader = csv.DictReader(handle, delimiter=delimiter)
         missing = set(required).difference(reader.fieldnames or [])
         if missing:
             raise ValueError(f"{path} is missing columns: {', '.join(sorted(missing))}")
@@ -341,6 +350,24 @@ def number(row, key, location):
     return value
 
 
+def normalize_export(source, output):
+    if source.resolve() == output.resolve():
+        raise ValueError("The output must be a different file from the original export")
+    rows = read_csv(source, INSTRUMENT_COLUMNS, delimiter="\t")
+    normalized = []
+    for line, row in enumerate(rows, start=2):
+        location = f"{source}, row {line}"
+        if None in row:
+            raise ValueError(f"{location}: unexpected extra fields")
+        values = {key: (row[heading] or "").strip().replace(",", ".")
+                  for heading, key in INSTRUMENT_COLUMNS.items()}
+        for key in values:
+            number(values, key, location)
+        normalized.append(values)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    write_records(output, normalized)
+
+
 def load_raw_tensile(manifest):
     rows = read_csv(manifest, [
         "specimen_id", "condition_id", "cross_section_mm2", "gauge_length_mm", "trace_csv",
@@ -405,10 +432,15 @@ def main():
     raw = commands.add_parser("raw", help="Plot engineering curves from normalized instrument exports")
     raw.add_argument("--manifest", type=Path, required=True)
     raw.add_argument("--output-dir", type=Path, default=PROJECT / "results" / "raw-tensile")
+    normalize = commands.add_parser("normalize-export", help="Convert an original instrument TXT export to CSV")
+    normalize.add_argument("source", type=Path)
+    normalize.add_argument("output", type=Path)
     args = parser.parse_args()
     try:
         if args.command == "raw":
             plot_raw_tensile(args.manifest, args.output_dir)
+        elif args.command == "normalize-export":
+            normalize_export(args.source, args.output)
         elif args.command == "report":
             plot_report(args.output_dir)
         else:

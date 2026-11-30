@@ -15,9 +15,9 @@ The recorded T6 procedure used a 450 °C hold for 5 h, a water quench and ageing
 
 ## Two-alloy optical comparison
 
-![Annotated 1000× optical micrographs of 2 mm as-cast 226D and Castaduct-42, both with their original 20 µm scale bars](../results/microstructure/two-mm-alloy-comparison.png)
+![Original Figure 9 optical micrographs of 2 mm as-cast 226D and Castaduct-42 with the original phase annotations](../results/microstructure/two-mm-alloy-comparison.png)
 
-*Reconstructed from the original optical TIFFs corresponding to Fig. 9 in the HPDC technical record, §4.2. Both plates were as-cast, 2 mm thick, vacuum assisted and produced at 0.5 m/s first-stage plunger speed. Transverse sections were mounted, ground and polished before imaging with a Leica optical microscope. The comparison uses full interior fields from Sample 1 and Sample 6 at the same calibration.*
+*Figure 9 from the HPDC technical record, §4.2, p. 21. Panel (a) shows Sample 1 (226D) and panel (b) shows Sample 6 (Castaduct-42). Both plates were as-cast, 2 mm thick, vacuum assisted and produced at 0.5 m/s first-stage plunger speed. Transverse sections were mounted, ground and polished before imaging with a Leica optical microscope. The original annotation partly covers the scale bar.*
 
 | Alloy | What the selected section shows | Phase interpretation |
 | --- | --- | --- |
@@ -26,10 +26,6 @@ The recorded T6 procedure used a 450 °C hold for 5 h, a water quench and ageing
 
 Phase assignments combine optical morphology with the alloy references. Confirming individual phases would require compositional or diffraction evidence. A single field per alloy supports a qualitative comparison of microconstituents. [HPDC AlSi9Cu3(Fe) microstructure study](https://www.research.unipd.it/handle/11577/2906101). [Rheinfelden Castaduct-42 micrographs and composition](https://rheinfelden-alloys.eu/wp-content/uploads/2018/01/Handbook-Al-HPDC-Alloys-for-Structural-Casts_RHEINFELDEN-ALLOYS_2017_EN.pdf#page=30).
 
-## Reproduce the figure
+## Image provenance
 
-```bash
-python scripts/plot_microstructure.py
-```
-
-The two unmodified 2560 × 1920 TIFFs are in [`data/microstructure/`](../data/microstructure/). The script measures the 371-pixel horizontal scale bar labelled 20 µm in each TIFF, giving approximately 0.0539 µm/px and a 138 × 104 µm field of view. Marker locations are selected by visual inspection. Both panels retain their original scale bars.
+The displayed panel is the figure image extracted directly from the PDF. The corresponding full-field microscope TIFFs with unobstructed scale bars are available for inspection in [`data/microstructure/`](../data/microstructure/).

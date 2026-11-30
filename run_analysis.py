@@ -8,7 +8,6 @@ from pathlib import Path
 def main():
     project = Path(__file__).resolve().parent
     scripts = (
-        "plot_microstructure.py",
         "plot_mechanical.py",
         "assemble_simulation_figures.py",
     )

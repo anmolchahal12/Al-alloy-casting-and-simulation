@@ -1,6 +1,6 @@
 # Raw data intake
 
-Keep additional instrument and simulation exports here for local analysis. The versioned [project inputs](../README.md) include the two supplied tensile traces, specimen summaries, optical fields, and archived simulation views.
+Keep additional instrument and simulation exports here for local analysis. The versioned [original tensile files](../tensile/source/) contain the two supplied instrument exports and specimen workbook. The [data index](../README.md) also lists the optical fields and archived solver views.
 
 ## Tensile tests
 

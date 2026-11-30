@@ -9,7 +9,7 @@
 | 226D (AlSi9Cu3Fe) | 1 | 9,193 | 300.52 MPa | 0.917% |
 | Castaduct-42 (AlMg4Fe2) | 3 | 25,337 | 274.41 MPa | 6.439% |
 
-The curves use the engineering strain and stress channels in the two [normalized instrument exports](../data/tensile/traces.csv). The parser retains every reading in acquisition order. It reads the peak directly from the stress channel and takes strain from the same row. The exports match the shape and approximate peaks of the project report's stress–strain graphic. Condition labels follow that graphic and the example export labels. No specimen-level link between the two exports and the tensile workbook was supplied. The last logged strain is included in the [peak table](../results/tensile-example-peaks.csv). Elongation at break comes from the specimen metrics because the two traces end with load still present.
+The curves use the engineering strain and stress channels in the two [normalized instrument exports](../data/tensile/traces.csv). The parser retains every reading in acquisition order. It reads the peak directly from the stress channel and takes strain from the same row. The exports match the shape and approximate peaks of the project report's stress–strain graphic. Condition labels follow that graphic and the example export labels. No specimen-level link between the two exports and the tensile workbook was supplied. The last logged strain is included in the [peak table](../results/tensile-example-peaks.csv). Elongation at break comes from the specimen metrics because the two traces end with load still present. [226D raw instrument export](../data/tensile/source/tensile-trace-01.txt) · [Castaduct-42 raw instrument export](../data/tensile/source/tensile-trace-03.txt)
 
 ### Why the Castaduct-42 curve rises and drops repeatedly
 
@@ -46,4 +46,13 @@ python -m pip install -r requirements.txt
 python scripts/plot_mechanical.py
 ```
 
-The [Python script](../scripts/plot_mechanical.py) reads the normalized specimen properties, density mass pairs and two full instrument example exports. The [project report values](../data/reported/) supply casting conditions, numerical comparators and hardness summaries. Normalization preserves the numeric fields and measurement order, converts decimal commas to decimal points and uses unit-bearing column names. See [raw data intake](../data/raw/) for the force and extensometer format for additional traces.
+The [Python script](../scripts/plot_mechanical.py) reads the normalized specimen properties, density mass pairs and two full instrument example exports. The [project report values](../data/reported/) supply casting conditions, numerical comparators and hardness summaries. The [original tensile exports](../data/tensile/source/) retain their original bytes under descriptive filenames. The [specimen workbook](../data/tensile/source/tensile-specimen-metrics.xlsx) preserves the seven sheets, cell values and formulas, with the creator, last-editor and local file-path metadata removed.
+
+To regenerate the two trace CSVs from the original exports, run:
+
+```sh
+python scripts/plot_mechanical.py normalize-export data/tensile/source/tensile-trace-01.txt data/tensile/example-01.csv
+python scripts/plot_mechanical.py normalize-export data/tensile/source/tensile-trace-03.txt data/tensile/example-03.csv
+```
+
+Normalization preserves the numeric fields and measurement order, converts decimal commas to decimal points and uses unit-bearing column names. See [raw data intake](../data/raw/) for the force and extensometer format for additional traces.

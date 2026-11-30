@@ -10,7 +10,7 @@ In the physical 5 mm as-cast 226D comparison, increasing first-stage speed from 
 
 ## Wall thickness and alloy response
 
-Reducing the plate thickness from 5 to 2 mm increased 226D mean UTS by **31.17 MPa**. A higher cooling rate in the thinner section can refine the solidification structure. Castaduct-42 shows a different response after screening an inconsistent strength record. Its 2 mm mean UTS was **251.40 MPa**, compared with **256.90 MPa** for the 5 mm baseline, and its mean elongation fell from **7.02% to 4.50%**. The calibrated 2 mm images illustrate the characteristic phases and morphology of each alloy. Thickness-dependent refinement would require additional matched fields and quantitative image analysis. [Tensile analysis](mechanical-analysis.md) · [Optical images and phase assignments](hpdc-experiment.md)
+Reducing the plate thickness from 5 to 2 mm increased 226D mean UTS by **31.17 MPa**. A higher cooling rate in the thinner section can refine the solidification structure. Castaduct-42 shows a different response after screening an inconsistent strength record. Its 2 mm mean UTS was **251.40 MPa**, compared with **256.90 MPa** for the 5 mm baseline, and its mean elongation fell from **7.02% to 4.50%**. The 2 mm optical images illustrate the characteristic phases and morphology of each alloy. Thickness-dependent refinement would require additional matched fields and quantitative image analysis. [Tensile analysis](mechanical-analysis.md) · [Optical images and phase assignments](hpdc-experiment.md)
 
 ## Heat treatment and deformation
 
