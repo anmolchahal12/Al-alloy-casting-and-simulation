@@ -133,5 +133,3 @@ python run_analysis.py
 ~~~
 
 The command rebuilds the tensile plots and tables and the seven simulation figure layouts. The original optical image is supplied as a reference. The trace-normalization commands and measurement limitations are documented with the tensile analysis. [Raw tensile files](data/tensile/source/) · [Data index](data/README.md) · [Python scripts](scripts/) · [All figures and tables](results/) · [Combined discussion](docs/process-property-discussion.md)
-
-Anmol Chahal contributed to optical microstructure interpretation and technical reporting. The measurement records and original simulation outputs are shared project material.
