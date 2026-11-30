@@ -1,0 +1,6 @@
+alloy,baseline_condition_id,comparison_condition_id,parameter_change,delta_uts_mpa,delta_yield_strength_mpa,delta_elongation_percentage_points
+AlSi9Cu3Fe,4,1,Wall thickness: 5 to 2 mm,31.17,32.33,-0.12
+AlSi9Cu3Fe,4,2,Heat treatment: as cast to T6,71.83,39.33,2.04
+AlSi9Cu3Fe,4,5,Feed speed: 0.5 to 1.2 m/s,-32.17,-7.67,-0.27
+AlMg4Fe2,3,6,Wall thickness: 5 to 2 mm,-5.50,17.10,-2.52
+AlMg4Fe2,3,7,Heat treatment: as cast to T6,-41.75,-14.18,-3.12

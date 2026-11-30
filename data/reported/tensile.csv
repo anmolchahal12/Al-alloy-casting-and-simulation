@@ -1,0 +1,8 @@
+condition_id,alloy,wall_thickness_mm,heat_treatment,vacuum_assisted,feed_speed_m_s,uts_mpa,yield_strength_mpa,elongation_at_break_pct,source
+1,AlSi9Cu3Fe,2,As cast,yes,0.5,330.17,245.17,0.81,HPDC project report Tables 1 and 3
+4,AlSi9Cu3Fe,5,As cast,yes,0.5,299,212.83,0.94,HPDC project report Tables 1 and 3
+2,AlSi9Cu3Fe,5,T6,yes,0.5,370.83,252.17,2.98,HPDC project report Tables 1 and 3
+5,AlSi9Cu3Fe,5,As cast,yes,1.2,266.83,205.17,0.66,HPDC project report Tables 1 and 3
+6,AlMg4Fe2,2,As cast,yes,0.5,251.4,146.97,4.50,HPDC project report Tables 1 and 3
+3,AlMg4Fe2,5,As cast,yes,0.5,218.77,129.87,7.02,HPDC project report Tables 1 and 3
+7,AlMg4Fe2,5,T6,yes,0.5,215.15,115.68,3.90,HPDC project report Tables 1 and 3

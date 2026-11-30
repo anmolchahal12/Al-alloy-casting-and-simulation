@@ -1,0 +1,2 @@
+condition_id,specimen_id,uts_mpa,yield_strength_mpa,reason,handling
+3,4,28.1,138.5,Maximum engineering stress is below the recorded yield strength,Exclude UTS from screened UTS statistics; retain source record and other metrics

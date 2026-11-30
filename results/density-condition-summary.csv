@@ -1,0 +1,8 @@
+condition_id,alloy,source,measurement_count,mean_g_cm3,standard_deviation_g_cm3,reported_mean_g_cm3,reported_standard_deviation_g_cm3
+1,AlSi9Cu3Fe,reported summary,,2.775401,0.002934,2.775401,0.002934
+4,AlSi9Cu3Fe,buoyancy masses,6,2.772670,0.001920,2.772670,0.001920
+2,AlSi9Cu3Fe,reported summary,,2.756380,0.005126,2.756380,0.005126
+5,AlSi9Cu3Fe,buoyancy masses,6,2.764055,0.009063,2.764055,0.009063
+6,AlMg4Fe2,buoyancy masses,9,2.666650,0.008332,2.666650,0.009496
+3,AlMg4Fe2,reported summary,,2.673144,0.036917,2.673144,0.036917
+7,AlMg4Fe2,buoyancy masses,9,2.676230,0.002365,2.676230,0.001186
